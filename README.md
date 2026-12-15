@@ -1,0 +1,2 @@
+# macrostudio-licenses
+MacroStudio licenses
